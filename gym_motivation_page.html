@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frases Motivacionales GYM</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #fff;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #ff6b6b, #ee5a6f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.8; }
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #ddd;
+            margin-top: 10px;
+        }
+
+        .quotes-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .quote-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .quote-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 107, 107, 0.1), transparent);
+            transform: rotate(45deg);
+            transition: 0.5s;
+        }
+
+        .quote-card:hover::before {
+            left: 100%;
+        }
+
+        .quote-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 50px rgba(255, 107, 107, 0.3);
+        }
+
+        .quote-text {
+            font-size: 1.3em;
+            font-style: italic;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .quote-author {
+            color: #ff6b6b;
+            font-weight: bold;
+            text-align: right;
+        }
+
+        .contact-section {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 50px;
+            border-radius: 20px;
+            margin: 40px 0;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .contact-section h2 {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            color: #ff6b6b;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .contact-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 25px 40px;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            cursor: pointer;
+        }
+
+        .contact-item:hover {
+            background: rgba(255, 107, 107, 0.2);
+            border-color: #ff6b6b;
+            transform: scale(1.05);
+        }
+
+        .contact-label {
+            font-size: 0.9em;
+            color: #aaa;
+            margin-bottom: 5px;
+        }
+
+        .contact-value {
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        .contact-value a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-value a:hover {
+            color: #ff6b6b;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+            margin-top: 40px;
+        }
+
+        .author-name {
+            font-size: 1.5em;
+            color: #ff6b6b;
+            font-weight: bold;
+            margin-top: 20px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .quotes-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💪 FRASES MOTIVACIONALES GYM 💪</h1>
+            <p class="subtitle">Inspírate y alcanza tus metas</p>
+        </header>
+
+        <div class="quotes-section">
+            <div class="quote-card">
+                <div class="quote-text">
+                    "El dolor que sientes hoy será la fuerza que sentirás mañana."
+                </div>
+                <div class="quote-author">- Anónimo</div>
+            </div>
+
+            <div class="quote-card">
+                <div class="quote-text">
+                    "No se trata de ser mejor que alguien más, se trata de ser mejor que ayer."
+                </div>
+                <div class="quote-author">- Anónimo</div>
+            </div>
+
+            <div class="quote-card">
+                <div class="quote-text">
+                    "Los campeones no se hacen en los gimnasios. Se hacen de algo profundo dentro de ellos."
+                </div>
+                <div class="quote-author">- Muhammad Ali</div>
+            </div>
+
+            <div class="quote-card">
+                <div class="quote-text">
+                    "La única persona a la que estás destinado a vencer es a la persona que fuiste ayer."
+                </div>
+                <div class="quote-author">- Anónimo</div>
+            </div>
+
+            <div class="quote-card">
+                <div class="quote-text">
+                    "El éxito no es para los elegidos, es para los que eligen trabajar duro."
+                </div>
+                <div class="quote-author">- Anónimo</div>
+            </div>
+
+            <div class="quote-card">
+                <div class="quote-text">
+                    "Tu cuerpo puede soportar casi cualquier cosa. Es tu mente la que debes convencer."
+                </div>
+                <div class="quote-author">- Anónimo</div>
+            </div>
+
+            <div class="quote-card">
+                <div class="quote-text">
+                    "La disciplina es hacer lo que necesitas hacer, incluso cuando no quieres hacerlo."
+                </div>
+                <div class="quote-author">- Anónimo</div>
+            </div>
+
+            <div class="quote-card">
+                <div class="quote-text">
+                    "No pares cuando estés cansado. Para cuando hayas terminado."
+                </div>
+                <div class="quote-author">- Anónimo</div>
+            </div>
+
+            <div class="quote-card">
+                <div class="quote-text">
+                    "El único mal entrenamiento es el que no hiciste."
+                </div>
+                <div class="quote-author">- Anónimo</div>
+            </div>
+        </div>
+
+        <div class="contact-section">
+            <h2>📱 Contáctanos</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;">¿Necesitas motivación personalizada o asesoría fitness?</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div style="font-size: 2.5em; margin-bottom: 10px;">📞</div>
+                    <div class="contact-label">Teléfono</div>
+                    <div class="contact-value">
+                        <a href="tel:3203796050">320-379-6050</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div style="font-size: 2.5em; margin-bottom: 10px;">📧</div>
+                    <div class="contact-label">Email</div>
+                    <div class="contact-value">
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=franchesc0keiver123@gmail.com" target="_blank">franchesc0keiver123@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2025 Frank Keiver Luna Escalante | ¡Sigue entrenando duro! 💪</p>
+        </footer>
+    </div>
+</body>
+</html>
